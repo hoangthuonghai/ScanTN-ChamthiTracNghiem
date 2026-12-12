@@ -1,6 +1,6 @@
 // Service worker của ScanTN - Chấm thi Trắc nghiệm
 // Tăng số CACHE_NAME (v1 -> v2 ...) mỗi khi muốn buộc xoá cache ảnh/icon cũ.
-const CACHE_NAME = 'scantn-cache-v1';
+const CACHE_NAME = 'scantn-cache-v2';
 const PRECACHE_URLS = [
   './',
   './index.html',
@@ -14,13 +14,30 @@ const PRECACHE_URLS = [
   './libs/pdf.min.js',
   './libs/pdf.worker.min.js',
   './libs/jsQR.min.js',
-  './libs/qrcode.min.js'
+  './libs/qrcode.min.js',
+  './data/phieu-mau.json',
+  './data/phieu/pp_mwm4vwlziyj.txt',
+  './data/phieu/pf_mwm4vwlziyj_wi.txt',
+  './data/phieu/pz_mwm4vwlziyj.txt',
+  './data/phieu/pp_mwm4wedxqft.txt',
+  './data/phieu/pf_mwm4wedxqft_wi.txt',
+  './data/phieu/pz_mwm4wedxqft.txt',
+  './data/phieu/pp_mwxod1z57ve.txt',
+  './data/phieu/pf_mwxod1z57ve_wi.txt',
+  './data/phieu/pz_mwxod1z57ve.txt',
+  './data/phieu/pp_mwm4yjflpaj.txt',
+  './data/phieu/pf_mwm4yjflpaj_wi.txt',
+  './data/phieu/pz_mwm4yjflpaj.txt',
+  './data/mau/mau-dap-an.xlsx',
+  './data/mau/mau-danh-sach-hoc-sinh.xlsx',
+  './data/mau/en-answer-key.xlsx',
+  './data/mau/en-student-list.xlsx'
 ];
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(PRECACHE_URLS)).catch(() => {})
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(PRECACHE_URLS)).catch((e) => console.error('ScanTN: lỗi tải cache', e))
   );
 });
 
