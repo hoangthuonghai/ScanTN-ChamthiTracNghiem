@@ -1,5 +1,4 @@
 <p align="center">
-  <!-- Thay link bên dưới bằng link ảnh icon của bạn -->
   <img src="https://raw.githubusercontent.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/main/assets/icon.png" alt="ScanTN Logo" width="140" height="140">
 </p>
 
@@ -19,19 +18,19 @@
 
 <p align="center">
   <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases/latest/download/ScanTN.apk">
-    <img src="https://img.shields.io/badge/GET_IT_FOR-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=000000" alt="Tải cho Android">
+    <img src="https://img.shields.io/badge/🤖_GET_IT_FOR-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=000000" alt="Tải cho Android">
   </a>
   &nbsp;
   <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases/latest/download/ScanTN_x64.msi">
-    <img src="https://img.shields.io/badge/DOWNLOAD_FOR-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white&labelColor=000000" alt="Tải cho Windows">
+    <img src="https://img.shields.io/badge/🪟_DOWNLOAD_FOR-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white&labelColor=000000" alt="Tải cho Windows">
   </a>
   <br><br>
   <a href="https://hoangthuonghai.github.io/ScanTN-ChamthiTracNghiem/">
-    <img src="https://img.shields.io/badge/USE_ON-macOS-ffffff?style=for-the-badge&logo=apple&logoColor=white&labelColor=000000" alt="Dùng trên macOS">
+    <img src="https://img.shields.io/badge/🍎_USE_ON-macOS-ffffff?style=for-the-badge&logo=apple&logoColor=white&labelColor=000000" alt="Dùng trên macOS">
   </a>
   &nbsp;
   <a href="https://hoangthuonghai.github.io/ScanTN-ChamthiTracNghiem/">
-    <img src="https://img.shields.io/badge/USE_ON-iPhone__iPad-ffffff?style=for-the-badge&logo=safari&logoColor=white&labelColor=000000" alt="Dùng trên iPhone/iPad">
+    <img src="https://img.shields.io/badge/📱_USE_ON-iPhone__iPad-ffffff?style=for-the-badge&logo=safari&logoColor=white&labelColor=000000" alt="Dùng trên iPhone/iPad">
   </a>
 </p>
 
