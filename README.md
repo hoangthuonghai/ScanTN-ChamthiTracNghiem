@@ -17,20 +17,40 @@
 ## 📥 Tải xuống phiên bản mới nhất
 
 <p align="center">
-  <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases/latest/download/ScanTN.apk">
-    <img src="https://img.shields.io/badge/🤖_GET_IT_FOR-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=000000" alt="Tải cho Android">
+  <!-- Android -->
+  <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases/latest/download/ScanTN.apk" style="display:inline-flex;align-items:center;text-decoration:none;border-radius:8px;overflow:hidden;border:1px solid #333;">
+    <span style="background:#000;color:#fff;padding:10px 16px;display:flex;align-items:center;gap:8px;">
+      <span>🤖</span>
+      <span style="font-size:15px;font-weight:500;">GET IT FOR</span>
+    </span>
+    <span style="background:#2ecc71;color:#fff;padding:10px 24px;font-size:16px;font-weight:bold;">ANDROID</span>
   </a>
-  &nbsp;
-  <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases/latest/download/ScanTN_x64.msi">
-    <img src="https://img.shields.io/badge/🪟_DOWNLOAD_FOR-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white&labelColor=000000" alt="Tải cho Windows">
+  &nbsp;&nbsp;
+  <!-- Windows -->
+  <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases/latest/download/ScanTN_x64.msi" style="display:inline-flex;align-items:center;text-decoration:none;border-radius:8px;overflow:hidden;border:1px solid #333;">
+    <span style="background:#000;color:#fff;padding:10px 16px;display:flex;align-items:center;gap:8px;">
+      <span>🪟</span>
+      <span style="font-size:15px;font-weight:500;">DOWNLOAD FOR</span>
+    </span>
+    <span style="background:#0078ff;color:#fff;padding:10px 24px;font-size:16px;font-weight:bold;">WINDOWS</span>
   </a>
   <br><br>
-  <a href="https://hoangthuonghai.github.io/ScanTN-ChamthiTracNghiem/">
-    <img src="https://img.shields.io/badge/🍎_USE_ON-macOS-ffffff?style=for-the-badge&logo=apple&logoColor=white&labelColor=000000" alt="Dùng trên macOS">
+  <!-- macOS -->
+  <a href="https://hoangthuonghai.github.io/ScanTN-ChamthiTracNghiem/" style="display:inline-flex;align-items:center;text-decoration:none;border-radius:8px;overflow:hidden;border:1px solid #333;">
+    <span style="background:#000;color:#fff;padding:10px 16px;display:flex;align-items:center;gap:8px;">
+      <span>🍎</span>
+      <span style="font-size:15px;font-weight:500;">USE ON</span>
+    </span>
+    <span style="background:#111;color:#fff;padding:10px 24px;font-size:16px;font-weight:bold;">MACOS</span>
   </a>
-  &nbsp;
-  <a href="https://hoangthuonghai.github.io/ScanTN-ChamthiTracNghiem/">
-    <img src="https://img.shields.io/badge/📱_USE_ON-iPhone__iPad-ffffff?style=for-the-badge&logo=safari&logoColor=white&labelColor=000000" alt="Dùng trên iPhone/iPad">
+  &nbsp;&nbsp;
+  <!-- iPhone / iPad -->
+  <a href="https://hoangthuonghai.github.io/ScanTN-ChamthiTracNghiem/" style="display:inline-flex;align-items:center;text-decoration:none;border-radius:8px;overflow:hidden;border:1px solid #333;">
+    <span style="background:#000;color:#fff;padding:10px 16px;display:flex;align-items:center;gap:8px;">
+      <span>📱</span>
+      <span style="font-size:15px;font-weight:500;">USE ON</span>
+    </span>
+    <span style="background:#111;color:#fff;padding:10px 24px;font-size:16px;font-weight:bold;">IPHONE / IPAD</span>
   </a>
 </p>
 
