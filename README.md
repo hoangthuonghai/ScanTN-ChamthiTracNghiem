@@ -1,4 +1,5 @@
 <p align="center">
+  <!-- Thay link bên dưới bằng link ảnh icon của bạn -->
   <img src="https://raw.githubusercontent.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/main/assets/icon.png" alt="ScanTN Logo" width="128" height="128">
 </p>
 
@@ -22,7 +23,7 @@
     <img src="https://img.shields.io/badge/🤖_Android-.APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Tải cho Android">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases/latest/download/ScanTN-Windows.msi">
+  <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases/latest/download/ScanTN_x64.msi">
     <img src="https://img.shields.io/badge/🪟_Windows-.MSI-00A4EF?style=for-the-badge&logo=windows&logoColor=white" alt="Tải cho Windows">
   </a>
   <br><br>
@@ -44,7 +45,7 @@
 
 ## ⚠️ Lưu ý quan trọng trước khi cài đặt
 
-> Phiên bản Android và Windows hiện chưa có chứng chỉ ký số trả phí từ Google và Microsoft. Vì vậy khi cài, hệ thống sẽ hiện thông báo **"không xác minh được nhà phát triển"** — điều này hoàn toàn bình thường, **không có nghĩa là ứng dụng có nguy hiểm**. Dưới đây là cách cho phép ứng dụng chạy trên từng hệ điều hành.
+> ScanTN hiện chưa có chứng chỉ ký số trả phí từ Microsoft và Google. Vì vậy khi cài, hệ thống sẽ hiện thông báo **"không xác minh được nhà phát triển"** — điều này hoàn toàn bình thường, **không có nghĩa là ứng dụng có nguy hiểm**. Dưới đây là cách cho phép ứng dụng chạy trên từng hệ điều hành.
 
 ---
 
@@ -54,7 +55,7 @@
 
 ### 🤖 ANDROID
 
-**Bước 1 — Tải tệp:** Tải tệp `.apk` từ nút tải ở trên.
+**Bước 1 — Tải tệp:** Tải tệp `ScanTN.apk` từ nút tải ở trên.
 
 **Bước 2 — Cho phép cài từ nguồn không xác định:**
 - Mở tệp vừa tải → hệ thống hiện thông báo chặn cài đặt
@@ -72,7 +73,7 @@
 
 ### 🪟 WINDOWS
 
-**Bước 1 — Tải tệp:** Tải tệp `.msi` từ nút tải ở trên.
+**Bước 1 — Tải tệp:** Tải tệp `ScanTN_x64.msi` từ nút tải ở trên.
 - Nếu trình duyệt cảnh báo "Tệp không phổ biến" → nhấn **Giữ lại / Vẫn giữ**
 
 **Bước 2 — Bỏ qua SmartScreen:**
@@ -123,7 +124,7 @@
 
 | Nền tảng | Cách cập nhật |
 |----------|---------------|
-| **Android / Windows** | Tải bản mới từ trang Releases và cài đè lên. ✅ Không cần lặp lại các bước "cho phép" — chỉ cần làm 1 lần lúc cài đầu tiên |
+| **Android / Windows** | Tải bản mới từ trang Releases — nút tải trên README luôn trỏ đến bản mới nhất tự động ✅ Không cần sửa link nữa! |
 | **iPhone / iPad / macOS** | Không cần làm gì cả! Mỗi lần mở ứng dụng sẽ tự động tải phiên bản mới nhất ✅ |
 
 ---
@@ -136,8 +137,8 @@
 **Tại sao không có tệp cài đặt cho macOS/iOS?**
 → Để đơn giản và miễn phí cho mọi người, phiên bản trên iPhone, iPad và Mac dùng trực tiếp qua trình duyệt Safari. Không cần cài đặt, không cần cập nhật thủ công!
 
-**Phải làm lại các bước cho phép khi cập nhật không?**
-→ **Không.** Chỉ cần làm 1 lần lúc cài đầu tiên thôi. Các bản cập nhật sau cài đè lên là dùng thẳng.
+**Phải sửa link trong README mỗi lần ra bản mới không?**
+→ **Không nữa!** Từ bây giờ, mỗi lần phát hành bản mới chỉ cần đính kèm tệp với tên cố định: `ScanTN.apk` và `ScanTN_x64.msi` vào bản phát hành. Link `/latest/download/` sẽ tự động trỏ đến bản mới nhất cho bạn. 🎉
 
 ---
 
