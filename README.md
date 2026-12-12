@@ -39,7 +39,6 @@
 ---
 
 ## ⚠️ Lưu ý quan trọng trước khi cài đặt
-
 > **ScanTN** hiện chưa có chứng chỉ ký số trả phí từ Microsoft và Google. Vì vậy khi cài, hệ thống sẽ hiện thông báo **"không xác minh được nhà phát triển"** — điều này hoàn toàn bình thường, không có nghĩa là ứng dụng có nguy hiểm. Dưới đây là cách cho phép ứng dụng chạy trên từng hệ điều hành.
 
 ---
