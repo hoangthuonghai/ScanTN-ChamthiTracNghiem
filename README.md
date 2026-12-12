@@ -25,10 +25,10 @@
   </a>
   <br>
   <a href="https://hoangthuonghai.github.io/ScanTN-ChamthiTracNghiem/">
-    <img src="assets/btn-macos.svg" width="250" alt="Use on macOS">
+    <img src="assets/btn-ios.svg" width="250" alt="Use on iPhone / iPad">
   </a>
   <a href="https://hoangthuonghai.github.io/ScanTN-ChamthiTracNghiem/">
-    <img src="assets/btn-ios.svg" width="250" alt="Use on iPhone / iPad">
+    <img src="assets/btn-macos.svg" width="250" alt="Use on macOS">
   </a>
 </p>
 
