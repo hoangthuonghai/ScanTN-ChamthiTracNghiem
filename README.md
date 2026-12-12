@@ -17,40 +17,20 @@
 ## 📥 Tải xuống phiên bản mới nhất
 
 <p align="center">
-  <!-- Android -->
-  <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases/latest/download/ScanTN.apk" style="display:inline-flex;align-items:center;text-decoration:none;border-radius:8px;overflow:hidden;border:1px solid #333;">
-    <span style="background:#000;color:#fff;padding:10px 16px;display:flex;align-items:center;gap:8px;">
-      <span>🤖</span>
-      <span style="font-size:15px;font-weight:500;">GET IT FOR</span>
-    </span>
-    <span style="background:#2ecc71;color:#fff;padding:10px 24px;font-size:16px;font-weight:bold;">ANDROID</span>
+  <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases/latest/download/ScanTN.apk">
+    <img src="https://img.shields.io/badge/GET_IT_FOR-Android-3DDC84?labelColor=000000&style=for-the-badge&logo=android&logoColor=white" alt="GET IT FOR Android">
   </a>
-  &nbsp;&nbsp;
-  <!-- Windows -->
-  <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases/latest/download/ScanTN_x64.msi" style="display:inline-flex;align-items:center;text-decoration:none;border-radius:8px;overflow:hidden;border:1px solid #333;">
-    <span style="background:#000;color:#fff;padding:10px 16px;display:flex;align-items:center;gap:8px;">
-      <span>🪟</span>
-      <span style="font-size:15px;font-weight:500;">DOWNLOAD FOR</span>
-    </span>
-    <span style="background:#0078ff;color:#fff;padding:10px 24px;font-size:16px;font-weight:bold;">WINDOWS</span>
+  &nbsp;
+  <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases/latest/download/ScanTN_x64.msi">
+    <img src="https://img.shields.io/badge/DOWNLOAD_FOR-Windows-0078D6?labelColor=000000&style=for-the-badge&logo=windows&logoColor=white" alt="DOWNLOAD FOR Windows">
   </a>
   <br><br>
-  <!-- macOS -->
-  <a href="https://hoangthuonghai.github.io/ScanTN-ChamthiTracNghiem/" style="display:inline-flex;align-items:center;text-decoration:none;border-radius:8px;overflow:hidden;border:1px solid #333;">
-    <span style="background:#000;color:#fff;padding:10px 16px;display:flex;align-items:center;gap:8px;">
-      <span>🍎</span>
-      <span style="font-size:15px;font-weight:500;">USE ON</span>
-    </span>
-    <span style="background:#111;color:#fff;padding:10px 24px;font-size:16px;font-weight:bold;">MACOS</span>
+  <a href="https://hoangthuonghai.github.io/ScanTN-ChamthiTracNghiem/">
+    <img src="https://img.shields.io/badge/USE_ON-macOS-111111?labelColor=000000&style=for-the-badge&logo=apple&logoColor=white" alt="USE ON macOS">
   </a>
-  &nbsp;&nbsp;
-  <!-- iPhone / iPad -->
-  <a href="https://hoangthuonghai.github.io/ScanTN-ChamthiTracNghiem/" style="display:inline-flex;align-items:center;text-decoration:none;border-radius:8px;overflow:hidden;border:1px solid #333;">
-    <span style="background:#000;color:#fff;padding:10px 16px;display:flex;align-items:center;gap:8px;">
-      <span>📱</span>
-      <span style="font-size:15px;font-weight:500;">USE ON</span>
-    </span>
-    <span style="background:#111;color:#fff;padding:10px 24px;font-size:16px;font-weight:bold;">IPHONE / IPAD</span>
+  &nbsp;
+  <a href="https://hoangthuonghai.github.io/ScanTN-ChamthiTracNghiem/">
+    <img src="https://img.shields.io/badge/USE_ON-iPhone__iPad-111111?labelColor=000000&style=for-the-badge&logo=safari&logoColor=white" alt="USE ON iPhone/iPad">
   </a>
 </p>
 
