@@ -8,7 +8,13 @@ const PRECACHE_URLS = [
   './icons/icon-192.png',
   './icons/icon-512.png',
   './icons/icon-maskable-512.png',
-  './icons/apple-touch-icon.png'
+  './icons/apple-touch-icon.png',
+  './libs/xlsx.full.min.js',
+  './libs/jspdf.umd.min.js',
+  './libs/pdf.min.js',
+  './libs/pdf.worker.min.js',
+  './libs/jsQR.min.js',
+  './libs/qrcode.min.js'
 ];
 
 self.addEventListener('install', (event) => {
