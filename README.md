@@ -18,23 +18,21 @@
 ## 📥 Tải xuống phiên bản mới nhất
 
 <p align="center">
-
   <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases/latest/download/ScanTN.apk">
-    <img src="https://img.shields.io/badge/🤖_Android-.APK-3DDC84?style=for-the-badge&amp;logo=android&amp;logoColor=white&amp;size=12" alt="Tải cho Android">
+    <img src="https://img.shields.io/badge/🤖_GET_IT_FOR-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Tải cho Android">
   </a>
   &nbsp;&nbsp;
   <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases/latest/download/ScanTN_x64.msi">
-    <img src="https://img.shields.io/badge/🪟_Windows-.MSI-00A4EF?style=for-the-badge&amp;logo=windows&amp;logoColor=white&amp;size=12" alt="Tải cho Windows">
+    <img src="https://img.shields.io/badge/🪟_DOWNLOAD_FOR-Windows-00A4EF?style=for-the-badge&logo=windows&logoColor=white" alt="Tải cho Windows">
   </a>
   <br><br>
   <a href="https://hoangthuonghai.github.io/ScanTN-ChamthiTracNghiem/">
-    <img src="https://img.shields.io/badge/🍎_macOS-Web_App-000000?style=for-the-badge&amp;logo=safari&amp;logoColor=white&amp;size=12" alt="Dùng trên macOS">
+    <img src="https://img.shields.io/badge/🍎_DOWNLOAD_FOR-macOS-000000?style=for-the-badge&logo=safari&logoColor=white" alt="Dùng trên macOS">
   </a>
   &nbsp;&nbsp;
   <a href="https://hoangthuonghai.github.io/ScanTN-ChamthiTracNghiem/">
-    <img src="https://img.shields.io/badge/📱_iPhone__iPad-Web_App-000000?style=for-the-badge&amp;logo=safari&amp;logoColor=white&amp;size=12" alt="Dùng trên iPhone/iPad">
+    <img src="https://img.shields.io/badge/📱_GET_IT_FOR-iPhone__iPad-000000?style=for-the-badge&logo=safari&logoColor=white" alt="Dùng trên iPhone/iPad">
   </a>
-
 </p>
 
 <p align="center">
@@ -124,8 +122,8 @@
 
 | Nền tảng | Cách cập nhật |
 |----------|---------------|
-| **Android / Windows** | ✅ **Mở ứng dụng → nhấn nút ⟳ Phiên bản trên màn hình chính** để cập nhật trực tiếp. Chỉ khi cần tệp cài đặt thủ công mới vào trang <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases">GitHub Releases</a>. |
-| **iPhone / iPad / macOS** | Không cần làm gì cả! Mỗi lần mở ứng dụng sẽ tự động tải phiên bản mới nhất ✅ |
+| **Android / Windows** | ✅ Mở ứng dụng → nhấn nút ⟳ **Version 2.0.1** trên màn hình chính để cập nhật trực tiếp. Chỉ khi cần tệp cài đặt thủ công mới vào trang <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases">GitHub Releases</a>. |
+| **iPhone / iPad / macOS** | ✅ **Không cần làm gì cả!** Mỗi lần mở ứng dụng sẽ tự động tải phiên bản mới nhất |
 
 ---
 
