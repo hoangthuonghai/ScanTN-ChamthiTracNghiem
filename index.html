@@ -1618,7 +1618,7 @@ async function saveFile(name,blob){name=tr(name);const C=window.Capacitor;
   /* dự phòng: Web Share của WebView */
   try{const f=new File([blob],name,{type:blob.type||'application/octet-stream'});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:name});return}}catch(x){if(x&&x.name=='AbortError')return;err+=' | '+(x&&x.message||x)}
   alert('Không chia sẻ được file "'+name+'".\nLý do: '+err);return}
- const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();if(window.__TAURI__)setTimeout(()=>alert('Đã tải về: '+name+'\nFile đã được lưu vào thư mục Downloads trên máy.'),400);setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)}
+ const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();toast('Đã tải về: '+name+'. Mở thư mục Downloads (Tải xuống) trên máy để xem file.');setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)}
 const dtxt=(e,g)=>`P1: (${g.o1.filter(Boolean).length}/${e.n1}) = ${fmt(g.s1)}   P2: (${g.o2.map(a=>a.filter(Boolean).length+'/4').join(' ; ')}) = ${fmt(g.s2)}   P3: (${g.o3.filter(Boolean).length}/${e.n3}) = ${fmt(g.s3)}`;
 /* trang PDF của 1 bài: raw=false → phiếu đúng sai (có đánh dấu), raw=true → phiếu gốc học sinh tô (không đánh dấu) */
 function maPhach(cx,e,r){if(S.mnMa===false)return;
