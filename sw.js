@@ -1,6 +1,6 @@
 // Service worker của ScanTN - Chấm thi Trắc nghiệm
 // Tăng số CACHE_NAME (v1 -> v2 ...) mỗi khi muốn buộc xoá cache ảnh/icon cũ.
-const CACHE_NAME = 'scantn-cache-v4';
+const CACHE_NAME = 'scantn-cache-v5';
 const PRECACHE_URLS = [
   './',
   './index.html',
