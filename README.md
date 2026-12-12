@@ -38,6 +38,10 @@
   📌 Luôn tự động lấy phiên bản mới nhất. Xem tất cả các phiên bản tại <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases">GitHub Releases</a>.
 </p>
 
+<p align="center">
+  📌 Luôn tự động lấy phiên bản mới nhất. Xem tất cả các phiên bản tại <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases">GitHub Releases</a>.
+</p>
+
 ---
 
 ## ⚠️ Lưu ý quan trọng trước khi cài đặt
