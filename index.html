@@ -2079,6 +2079,23 @@ const SEEDP=(async()=>{try{
  fixGuard();save();
  const w=await seedWrite([...new Set([...ids,...SEEDM.fixed])]);SEEDI=null;fixGuard();save();
  if(w&&(view=='vPapers'||view=='vPick')){try{R[view]()}catch(x){}}
+  /* đồng bộ phiếu mẫu theo "rev" trong data/phieu-mau.json: thêm phiếu mới, gỡ phiếu đã bỏ khỏi repo */
+  const rev=SEEDM.rev||0;
+  if(rev>(+localStorage.getItem('tncham_seed_rev')||0)){
+   const have=new Set(S.papers.map(x=>x.id)),add=SEEDM.papers.filter(p=>!have.has(p.id));
+   add.forEach(p=>S.papers.push(JSON.parse(JSON.stringify(p))));
+   const used=new Set();S.exams.forEach(e=>{if(e.type)used.add(e.type);(e.res||[]).forEach(r=>{if(r.pid)used.add(r.pid)})});
+   for(const id of (SEEDM.remove||[])){
+    if(used.has(id))continue;
+    const i=S.papers.findIndex(x=>x.id==id);if(i<0)continue;
+    S.papers.splice(i,1);
+    for(const k of['pp_'+id,'pz_'+id,'pf_'+id+'_wi','pf_'+id+'_wp','pf_'+id+'_fi','pf_'+id+'_fp']){try{await idbDel(k)}catch(x){}}
+   }
+   save();
+   await seedWrite(add.map(p=>p.id));SEEDI=null;fixGuard();save();
+   localStorage.setItem('tncham_seed_rev',String(rev));
+   try{R.vPapers()}catch(x){}
+  }
 }catch(x){}})();
 
 R.vHome();setFab(...FABS.vHome);$('#bk').style.display='none';syncFabs('vHome');
