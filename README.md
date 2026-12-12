@@ -22,7 +22,7 @@
 | 🪟 **Windows** | Mở bằng Edge/Chrome → ⋯ → **Cài đặt ScanTN** |
 | 🍎 **macOS** | Mở bằng Safari → Tệp → **Thêm vào Dock** |
 
-✅ Xong! Mở bất kỳ lúc nào — **luôn tự động cập nhật phiên bản mới nhất**
+✅ Xong! Mở bất kỳ lúc nào.
 
 ---
 
