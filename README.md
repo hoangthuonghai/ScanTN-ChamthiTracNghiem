@@ -18,19 +18,17 @@
 
 <p align="center">
   <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases/latest/download/ScanTN.apk">
-    <img src="https://img.shields.io/badge/GET_IT_FOR-Android-3DDC84?labelColor=000000&style=for-the-badge&logo=android&logoColor=white" alt="GET IT FOR Android">
+    <img src="assets/btn-android.svg" width="250" alt="Get it for Android">
   </a>
-  &nbsp;
   <a href="https://github.com/hoangthuonghai/ScanTN-ChamthiTracNghiem/releases/latest/download/ScanTN_x64.msi">
-    <img src="https://img.shields.io/badge/DOWNLOAD_FOR-Windows-0078D6?labelColor=000000&style=for-the-badge&logo=windows&logoColor=white" alt="DOWNLOAD FOR Windows">
+    <img src="assets/btn-windows.svg" width="250" alt="Download for Windows">
   </a>
-  <br><br>
+  <br>
   <a href="https://hoangthuonghai.github.io/ScanTN-ChamthiTracNghiem/">
-    <img src="https://img.shields.io/badge/USE_ON-macOS-111111?labelColor=000000&style=for-the-badge&logo=apple&logoColor=white" alt="USE ON macOS">
+    <img src="assets/btn-macos.svg" width="250" alt="Use on macOS">
   </a>
-  &nbsp;
   <a href="https://hoangthuonghai.github.io/ScanTN-ChamthiTracNghiem/">
-    <img src="https://img.shields.io/badge/USE_ON-iPhone__iPad-111111?labelColor=000000&style=for-the-badge&logo=safari&logoColor=white" alt="USE ON iPhone/iPad">
+    <img src="assets/btn-ios.svg" width="250" alt="Use on iPhone / iPad">
   </a>
 </p>
 
